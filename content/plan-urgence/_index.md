@@ -8,25 +8,24 @@ weight = 2
 
 Une crise se gère bien seulement si elle a été préparée. **Commencez par le point 0.**
 
-**0. Planifier** : préparez les accès, les sauvegardes et l'équipe avant une attaque.
-**1. Identifier** : repérez les signes et évaluez le périmètre sans détruire les preuves.
-**2. Répondre** : confinez l'incident, éliminez la cause et rétablissez les services.
-**3. Apprendre** : documentez ce qui s'est passé et réduisez le risque de récidive.
-
 Suivez les étapes dans l'ordre. Vous êtes en pleine attaque ? Passez à [1. Identifier]({{< relref "plan-urgence/1-identifier" >}}), puis à [2. Répondre]({{< relref "plan-urgence/2-repondre" >}}). En cas de danger immédiat pour des personnes, appelez les services d'urgence.
 
 ## 0. Planifier
 
+Préparez les accès, les sauvegardes et l'équipe avant une attaque.
 [Préparer votre PME avant l'incident →]({{< relref "plan-urgence/0-planifier" >}})
 
 ## 1. Identifier
 
+Repérez les signes et évaluez le périmètre sans détruire les preuves.
 [Évaluer les signes et le périmètre →]({{< relref "plan-urgence/1-identifier" >}})
 
 ## 2. Répondre
 
+Confinez l'incident, éliminez la cause et rétablissez les services.
 [Confiner, éradiquer et rétablir →]({{< relref "plan-urgence/2-repondre" >}})
 
 ## 3. Apprendre
 
+Documentez ce qui s'est passé et réduisez le risque de récidive.
 [Faire un retour d'expérience →]({{< relref "plan-urgence/3-retex" >}})
