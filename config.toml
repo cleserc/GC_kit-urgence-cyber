@@ -1,7 +1,7 @@
 baseURL = "https://urgence.guidecyber.ch"
 languageCode = "fr-ch"
 defaultContentLanguage = "fr-ch"
-title = "Kit d'urgence cyber — PME suisses"
+title = "Kit d'urgence cyber pour PME suisses"
 disableKinds = ["taxonomy", "term"]
 
 [params]

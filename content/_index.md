@@ -34,4 +34,4 @@ Prévenez les bons interlocuteurs dans le bon ordre et gardez une trace des appe
 
 En cas de doute, appelez votre prestataire informatique depuis un appareil non touché. Ne transmettez pas de mots de passe ni de codes de connexion par téléphone ou e-mail.
 
-Ce kit est gratuit et open source, sous licence CC BY-SA 4.0.
+Ce kit est gratuit et open source.
